@@ -1,4 +1,0 @@
-# Odczyt plikow Vector BLF
-python-can>=4.3
-# Dekodowanie sygnalow z plikow DBC (opcjonalne, tylko z --dbc)
-cantools>=39.4
