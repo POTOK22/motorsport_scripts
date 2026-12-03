@@ -1,0 +1,17 @@
+# Srodowiska wirtualne Pythona
+env*/
+.env*/
+venv*/
+.venv*/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Wyniki skryptow / lokalne dane
+*.csv
+*.blf
+
+# Edytor / system
+.vscode/
+desktop.ini

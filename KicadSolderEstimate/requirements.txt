@@ -1,0 +1,3 @@
+# kicad_solder_estimate.py korzysta wylacznie z biblioteki standardowej Pythona
+# (argparse, csv, math, re, sys, collections, dataclasses, pathlib).
+# Brak zewnetrznych zaleznosci - wymagany tylko Python >= 3.8.

@@ -1,0 +1,3 @@
+# kicad_fp_ranking.py korzysta wylacznie z biblioteki standardowej Pythona
+# (argparse, csv, hashlib, os, re, sys, collections).
+# Brak zewnetrznych zaleznosci - wymagany tylko Python >= 3.8.
